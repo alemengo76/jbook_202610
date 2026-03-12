@@ -3,7 +3,7 @@
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="" >
+<html lang="en" >
 
   <head>
     <meta charset="utf-8" />
@@ -15,32 +15,31 @@
   
   <script data-cfasync="false">
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
   </script>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=e353d410970836974a52" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=e353d410970836974a52" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=e353d410970836974a52" rel="stylesheet" />
 
   
-  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="_static/vendor/fontawesome/6.1.2/css/all.min.css?digest=e353d410970836974a52" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-regular-400.woff2" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
     <link rel="stylesheet" href="_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
     <link rel="stylesheet" type="text/css" href="_static/togglebutton.css" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css" />
-    <link rel="stylesheet" type="text/css" href="_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.4cbf315f70debaebd550c87a6162cf0f.min.css" />
   
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=e353d410970836974a52" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=e353d410970836974a52" />
 
     <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
     <script src="_static/jquery.js"></script>
@@ -56,11 +55,7 @@
     <script src="_static/togglebutton.js"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="_static/design-tabs.js"></script>
-    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
-const thebe_selector = ".thebe,.cell"
-const thebe_selector_input = "pre"
-const thebe_selector_output = ".output, .cell_output"
-</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="_static/sphinx-thebe.js"></script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -77,23 +72,19 @@ const thebe_selector_output = ".output, .cell_output"
 
   
   
-  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
-  
-  <div id="pst-scroll-pixel-helper"></div>
-  
-  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   
   <input type="checkbox"
           class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+          name="__primary"
+          id="__primary"/>
+  <label class="overlay overlay-primary" for="__primary"></label>
   
   <input type="checkbox"
           class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+          name="__secondary"
+          id="__secondary"/>
+  <label class="overlay overlay-secondary" for="__secondary"></label>
   
   <div class="search-button__wrapper">
     <div class="search-button__overlay"></div>
@@ -115,20 +106,12 @@ const thebe_selector_output = ".output, .cell_output"
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form></div>
   </div>
-
-  <div class="pst-async-banner-revealer d-none">
-  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
-</div>
-
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
-    </header>
+    <nav class="bd-header navbar navbar-expand-lg bd-navbar">
+    </nav>
   
-
   <div class="bd-container">
     <div class="bd-container__inner bd-page-width">
-      
-      
       
       <div class="bd-sidebar-primary bd-sidebar">
         
@@ -143,13 +126,9 @@ const thebe_selector_output = ".output, .cell_output"
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
         <div class="sidebar-primary-item">
-
-  
-    
   
 
 <a class="navbar-brand logo" href="intro.html">
-  
   
   
   
@@ -159,8 +138,8 @@ const thebe_selector_output = ".output, .cell_output"
       
     
     
-    <img src="_static/logo.png" class="logo__image only-light" alt="jbook_202610 - Home"/>
-    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="jbook_202610 - Home"/>`);</script>
+    <img src="_static/logo.png" class="logo__image only-light" alt="Logo image"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="Logo image"/>`);</script>
   
   
 </a></div>
@@ -191,7 +170,7 @@ const thebe_selector_output = ".output, .cell_output"
 
       </div>
       
-      <main id="main-content" class="bd-main" role="main">
+      <main id="main-content" class="bd-main">
         
         
 
@@ -200,7 +179,7 @@ const thebe_selector_output = ".output, .cell_output"
           <div class="bd-content">
             <div class="bd-article-container">
               
-              <div class="bd-header-article d-print-none">
+              <div class="bd-header-article">
 <div class="header-article-items header-article__inner">
   
     <div class="header-article-items__start">
@@ -329,22 +308,20 @@ const thebe_selector_output = ".output, .cell_output"
 </button>
 
 
-
 <script>
 document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  <button class="theme-switch-button btn btn-sm btn-outline-primary navbar-btn rounded-circle" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="theme-switch" data-mode="light"><i class="fa-solid fa-sun"></i></span>
+    <span class="theme-switch" data-mode="dark"><i class="fa-solid fa-moon"></i></span>
+    <span class="theme-switch" data-mode="auto"><i class="fa-solid fa-circle-half-stroke"></i></span>
   </button>
 `);
 </script>
 
-
 <script>
 document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
   </button>
 `);
 </script>
@@ -402,7 +379,7 @@ document.write(`
               
                 
 <div id="searchbox"></div>
-                <article class="bd-article">
+                <article class="bd-article" role="main">
                   
   <section id="fraude-en-transacciones-con-tarjeta-de-credito-en-europa">
 <h1><strong>Fraude en Transacciones con Tarjeta de Crédito en Europa</strong><a class="headerlink" href="#fraude-en-transacciones-con-tarjeta-de-credito-en-europa" title="Permalink to this heading">#</a></h1>
@@ -436,28 +413,16 @@ document.write(`
 <p>El conjunto de datos utilizado corresponde al dfset Credit Card Fraud Detection, disponible públicamente en Kaggle (<a class="reference external" href="https://www.kaggle.com/dfsets/mlg-ulb/creditcardfraud">https://www.kaggle.com/dfsets/mlg-ulb/creditcardfraud</a>). El dfset contiene transacciones realizadas por titulares de tarjetas de crédito europeos durante dos días en septiembre de 2013, con la finalidad de investigar la detección de fraude.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">seaborn</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sns</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">display</span><span class="p">,</span> <span class="n">Math</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">scipy.stats</span><span class="w"> </span><span class="kn">import</span> <span class="n">mannwhitneyu</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">pingouin</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pg</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">warnings</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">pandas</span> <span class="k">as</span> <span class="nn">pd</span>
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
+<span class="kn">import</span> <span class="nn">seaborn</span> <span class="k">as</span> <span class="nn">sns</span>
+<span class="kn">from</span> <span class="nn">IPython.display</span> <span class="kn">import</span> <span class="n">display</span><span class="p">,</span> <span class="n">Math</span>
+<span class="kn">from</span> <span class="nn">scipy.stats</span> <span class="kn">import</span> <span class="n">mannwhitneyu</span>
+<span class="kn">import</span> <span class="nn">pingouin</span> <span class="k">as</span> <span class="nn">pg</span>
+<span class="kn">import</span> <span class="nn">warnings</span>
 <span class="n">warnings</span><span class="o">.</span><span class="n">filterwarnings</span><span class="p">(</span><span class="s2">&quot;ignore&quot;</span><span class="p">)</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">statsmodels.stats.outliers_influence</span><span class="w"> </span><span class="kn">import</span> <span class="n">variance_inflation_factor</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
-<span class="ne">ModuleNotFoundError</span><span class="g g-Whitespace">                       </span>Traceback (most recent call last)
-<span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">line</span> <span class="mi">1</span>
-<span class="ne">----&gt; </span><span class="mi">1</span> <span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
-<span class="g g-Whitespace">      </span><span class="mi">2</span> <span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
-<span class="g g-Whitespace">      </span><span class="mi">3</span> <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
-
-<span class="ne">ModuleNotFoundError</span>: No module named &#39;pandas&#39;
+<span class="kn">from</span> <span class="nn">statsmodels.stats.outliers_influence</span> <span class="kn">import</span> <span class="n">variance_inflation_factor</span>
 </pre></div>
 </div>
 </div>
@@ -980,7 +945,7 @@ dtype: int64
 <h3><strong>5.1 Análisis univariado</strong><a class="headerlink" href="#analisis-univariado" title="Permalink to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">resumen</span><span class="p">(</span><span class="n">variable</span><span class="p">):</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">resumen</span><span class="p">(</span><span class="n">variable</span><span class="p">):</span>
     <span class="k">return</span> <span class="p">{</span>
         <span class="s2">&quot;mean&quot;</span><span class="p">:</span> <span class="n">variable</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span>
         <span class="s2">&quot;sd&quot;</span><span class="p">:</span> <span class="n">variable</span><span class="o">.</span><span class="n">std</span><span class="p">(),</span>
@@ -1768,7 +1733,7 @@ dtype: int64
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fraude</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">&quot;Class&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;1&quot;</span><span class="p">]</span>
 <span class="n">no_fraude</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">&quot;Class&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;0&quot;</span><span class="p">]</span>
 
-<span class="k">def</span><span class="w"> </span><span class="nf">resumen</span><span class="p">(</span><span class="n">variable</span><span class="p">):</span>
+<span class="k">def</span> <span class="nf">resumen</span><span class="p">(</span><span class="n">variable</span><span class="p">):</span>
     <span class="k">return</span> <span class="p">{</span>
         <span class="s2">&quot;n&quot;</span><span class="p">:</span> <span class="n">variable</span><span class="o">.</span><span class="n">count</span><span class="p">(),</span>
         <span class="s2">&quot;mean&quot;</span><span class="p">:</span> <span class="n">variable</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span>
@@ -1782,7 +1747,7 @@ dtype: int64
     <span class="p">}</span>
     
 
-<span class="k">def</span><span class="w"> </span><span class="nf">tabla_comparacion</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">variable</span><span class="p">):</span>
+<span class="k">def</span> <span class="nf">tabla_comparacion</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">variable</span><span class="p">):</span>
     
     <span class="n">res1</span> <span class="o">=</span> <span class="n">resumen</span><span class="p">(</span><span class="n">fraude</span><span class="p">[</span><span class="n">variable</span><span class="p">])</span>
     <span class="n">res2</span> <span class="o">=</span> <span class="n">resumen</span><span class="p">(</span><span class="n">no_fraude</span><span class="p">[</span><span class="n">variable</span><span class="p">])</span>
@@ -1910,13 +1875,13 @@ dtype: int64
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">grupo1</span> <span class="o">=</span> <span class="p">[]</span>
 
-<span class="k">def</span><span class="w"> </span><span class="nf">tabla_variable</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">variable</span><span class="p">):</span>
+<span class="k">def</span> <span class="nf">tabla_variable</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">variable</span><span class="p">):</span>
     
     <span class="n">fraude</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">&quot;Class&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;1&quot;</span><span class="p">][</span><span class="n">variable</span><span class="p">]</span>
     <span class="n">no_fraude</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">&quot;Class&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;0&quot;</span><span class="p">][</span><span class="n">variable</span><span class="p">]</span>
     <span class="n">total</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">variable</span><span class="p">]</span>
     
-    <span class="k">def</span><span class="w"> </span><span class="nf">resumen</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">def</span> <span class="nf">resumen</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
         <span class="k">return</span> <span class="p">{</span>
             <span class="s2">&quot;n&quot;</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="n">count</span><span class="p">(),</span>
             <span class="s2">&quot;mean&quot;</span><span class="p">:</span> <span class="n">x</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span>
@@ -3200,1047 +3165,35 @@ dtype: int64
     </tr>
   </tbody>
 </table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
+</div></div><div class="output traceback highlight-ipythontb notranslate"><div class="highlight"><pre><span></span><span class="gt">---------------------------------------------------------------------------</span>
+<span class="ne">KeyboardInterrupt</span><span class="g g-Whitespace">                         </span>Traceback (most recent call last)
+<span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">23</span><span class="p">],</span> <span class="n">line</span> <span class="mi">88</span>
+<span class="g g-Whitespace">     </span><span class="mi">85</span> <span class="n">variables</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="s1">&#39;Amount&#39;</span><span class="p">)</span>
+<span class="g g-Whitespace">     </span><span class="mi">87</span> <span class="k">for</span> <span class="n">var</span> <span class="ow">in</span> <span class="n">variables</span><span class="p">:</span>
+<span class="ne">---&gt; </span><span class="mi">88</span>     <span class="n">display</span><span class="p">(</span><span class="n">tabla_variable</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">var</span><span class="p">))</span>
 
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
+<span class="nn">Cell In[23], line 28,</span> in <span class="ni">tabla_variable</span><span class="nt">(df, variable)</span>
+<span class="g g-Whitespace">     </span><span class="mi">24</span> <span class="n">r_t</span> <span class="o">=</span> <span class="n">resumen</span><span class="p">(</span><span class="n">total</span><span class="p">)</span>
+<span class="g g-Whitespace">     </span><span class="mi">27</span> <span class="c1">#calculamos el Mann-Whitney U test y el tamaño de efecto tambien viene dentro</span>
+<span class="ne">---&gt; </span><span class="mi">28</span> <span class="n">res</span> <span class="o">=</span> <span class="n">pg</span><span class="o">.</span><span class="n">mwu</span><span class="p">(</span><span class="n">fraude</span><span class="p">,</span> <span class="n">no_fraude</span><span class="p">,</span> <span class="n">alternative</span><span class="o">=</span><span class="s1">&#39;two-sided&#39;</span><span class="p">)</span>
+<span class="g g-Whitespace">     </span><span class="mi">29</span> <span class="n">u_stat</span> <span class="o">=</span> <span class="n">res</span><span class="p">[</span><span class="s2">&quot;U-val&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+<span class="g g-Whitespace">     </span><span class="mi">30</span> <span class="n">pvalue</span> <span class="o">=</span> <span class="n">res</span><span class="p">[</span><span class="s2">&quot;p-val&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
 
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V16</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>-4.00 (3.83)</td>
-      <td>-3.30</td>
-      <td>-6.47</td>
-      <td>-1.14</td>
-      <td>5.33</td>
-      <td>-14.13–3.14</td>
-      <td>21244264.0</td>
-      <td>1.111e-145</td>
-      <td>-0.683</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>0.01 (0.84)</td>
-      <td>0.07</td>
-      <td>-0.46</td>
-      <td>0.52</td>
-      <td>0.99</td>
-      <td>-10.12–17.32</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>0.00 (0.87)</td>
-      <td>0.07</td>
-      <td>-0.47</td>
-      <td>0.52</td>
-      <td>0.99</td>
-      <td>-14.13–17.32</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
+<span class="nn">File c:\Users\Alejandra\miniconda3\envs\dataviz_venv\lib\site-packages\pingouin\nonparametric.py:294,</span> in <span class="ni">mwu</span><span class="nt">(x, y, alternative, **kwargs)</span>
+<span class="g g-Whitespace">    </span><span class="mi">289</span> <span class="n">uval_x</span><span class="p">,</span> <span class="n">pval</span> <span class="o">=</span> <span class="n">scipy</span><span class="o">.</span><span class="n">stats</span><span class="o">.</span><span class="n">mannwhitneyu</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">alternative</span><span class="o">=</span><span class="n">alternative</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+<span class="g g-Whitespace">    </span><span class="mi">291</span> <span class="c1"># Effect size 1: Common Language Effect Size</span>
+<span class="g g-Whitespace">    </span><span class="mi">292</span> <span class="c1"># CLES is tail-specific and calculated according to the formula given in</span>
+<span class="g g-Whitespace">    </span><span class="mi">293</span> <span class="c1"># Vargha and Delaney 2000 which works with ordinal data.</span>
+<span class="ne">--&gt; </span><span class="mi">294</span> <span class="n">diff</span> <span class="o">=</span> <span class="n">x</span><span class="p">[:,</span> <span class="kc">None</span><span class="p">]</span> <span class="o">-</span> <span class="n">y</span>
+<span class="g g-Whitespace">    </span><span class="mi">295</span> <span class="c1"># cles = max((diff &lt; 0).sum(), (diff &gt; 0).sum()) / diff.size</span>
+<span class="g g-Whitespace">    </span><span class="mi">296</span> <span class="c1"># Tail = &#39;greater&#39;, with ties set to 0.5</span>
+<span class="g g-Whitespace">    </span><span class="mi">297</span> <span class="c1"># Note that tail = &#39;two-sided&#39; gives same output as tail = &#39;greater&#39;</span>
+<span class="g g-Whitespace">    </span><span class="mi">298</span> <span class="n">cles</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">diff</span> <span class="o">==</span> <span class="mi">0</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">diff</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
 
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V17</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>-6.46 (6.97)</td>
-      <td>-5.16</td>
-      <td>-11.59</td>
-      <td>-1.13</td>
-      <td>10.46</td>
-      <td>-25.16–6.74</td>
-      <td>26732456.0</td>
-      <td>2.854e-113</td>
-      <td>-0.601</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>0.01 (0.75)</td>
-      <td>-0.07</td>
-      <td>-0.48</td>
-      <td>0.40</td>
-      <td>0.88</td>
-      <td>-17.10–9.25</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>0.00 (0.84)</td>
-      <td>-0.07</td>
-      <td>-0.48</td>
-      <td>0.40</td>
-      <td>0.88</td>
-      <td>-25.16–9.25</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V18</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>-2.16 (2.90)</td>
-      <td>-1.42</td>
-      <td>-4.57</td>
-      <td>0.12</td>
-      <td>4.69</td>
-      <td>-9.50–3.79</td>
-      <td>35744597.0</td>
-      <td>5.453e-69</td>
-      <td>-0.466</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>0.01 (0.82)</td>
-      <td>-0.00</td>
-      <td>-0.50</td>
-      <td>0.50</td>
-      <td>1.00</td>
-      <td>-5.37–5.04</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>0.00 (0.84)</td>
-      <td>-0.00</td>
-      <td>-0.50</td>
-      <td>0.50</td>
-      <td>1.00</td>
-      <td>-9.50–5.04</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V19</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>0.67 (1.53)</td>
-      <td>0.65</td>
-      <td>-0.30</td>
-      <td>1.66</td>
-      <td>1.96</td>
-      <td>-3.68–5.23</td>
-      <td>87947406.0</td>
-      <td>5.230e-32</td>
-      <td>0.313</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>-0.00 (0.81)</td>
-      <td>0.00</td>
-      <td>-0.46</td>
-      <td>0.46</td>
-      <td>0.91</td>
-      <td>-7.21–5.59</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>-0.00 (0.81)</td>
-      <td>0.00</td>
-      <td>-0.46</td>
-      <td>0.46</td>
-      <td>0.91</td>
-      <td>-7.21–5.59</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V20</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>0.41 (1.29)</td>
-      <td>0.29</td>
-      <td>-0.16</td>
-      <td>0.82</td>
-      <td>0.98</td>
-      <td>-4.13–11.06</td>
-      <td>87983679.0</td>
-      <td>4.106e-32</td>
-      <td>0.313</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>-0.00 (0.77)</td>
-      <td>-0.06</td>
-      <td>-0.21</td>
-      <td>0.13</td>
-      <td>0.34</td>
-      <td>-54.50–39.42</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>0.00 (0.77)</td>
-      <td>-0.06</td>
-      <td>-0.21</td>
-      <td>0.13</td>
-      <td>0.34</td>
-      <td>-54.50–39.42</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V21</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>0.47 (2.73)</td>
-      <td>0.57</td>
-      <td>0.03</td>
-      <td>1.19</td>
-      <td>1.16</td>
-      <td>-22.80–27.20</td>
-      <td>99578153.0</td>
-      <td>6.872e-75</td>
-      <td>0.486</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>-0.00 (0.72)</td>
-      <td>-0.03</td>
-      <td>-0.23</td>
-      <td>0.19</td>
-      <td>0.41</td>
-      <td>-34.83–22.61</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>-0.00 (0.72)</td>
-      <td>-0.03</td>
-      <td>-0.23</td>
-      <td>0.19</td>
-      <td>0.41</td>
-      <td>-34.83–27.20</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V22</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>0.09 (1.18)</td>
-      <td>0.06</td>
-      <td>-0.52</td>
-      <td>0.62</td>
-      <td>1.14</td>
-      <td>-8.89–8.36</td>
-      <td>69314702.0</td>
-      <td>1.914e-01</td>
-      <td>0.035</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>-0.00 (0.72)</td>
-      <td>0.01</td>
-      <td>-0.54</td>
-      <td>0.53</td>
-      <td>1.07</td>
-      <td>-10.93–10.50</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>-0.00 (0.72)</td>
-      <td>0.01</td>
-      <td>-0.54</td>
-      <td>0.53</td>
-      <td>1.07</td>
-      <td>-10.93–10.50</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V23</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>-0.10 (1.51)</td>
-      <td>-0.08</td>
-      <td>-0.34</td>
-      <td>0.29</td>
-      <td>0.63</td>
-      <td>-19.25–5.47</td>
-      <td>61509979.0</td>
-      <td>2.080e-03</td>
-      <td>-0.082</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>0.00 (0.62)</td>
-      <td>-0.01</td>
-      <td>-0.16</td>
-      <td>0.15</td>
-      <td>0.31</td>
-      <td>-44.81–22.53</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>0.00 (0.62)</td>
-      <td>-0.01</td>
-      <td>-0.16</td>
-      <td>0.15</td>
-      <td>0.31</td>
-      <td>-44.81–22.53</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V24</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>-0.11 (0.52)</td>
-      <td>-0.06</td>
-      <td>-0.44</td>
-      <td>0.28</td>
-      <td>0.72</td>
-      <td>-2.03–1.09</td>
-      <td>58362910.0</td>
-      <td>1.255e-06</td>
-      <td>-0.129</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>0.00 (0.61)</td>
-      <td>0.04</td>
-      <td>-0.35</td>
-      <td>0.44</td>
-      <td>0.79</td>
-      <td>-2.84–4.58</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>0.00 (0.61)</td>
-      <td>0.04</td>
-      <td>-0.35</td>
-      <td>0.44</td>
-      <td>0.79</td>
-      <td>-2.84–4.58</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V25</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>0.04 (0.81)</td>
-      <td>0.08</td>
-      <td>-0.32</td>
-      <td>0.46</td>
-      <td>0.78</td>
-      <td>-4.78–2.21</td>
-      <td>71299741.0</td>
-      <td>1.544e-02</td>
-      <td>0.064</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>-0.00 (0.52)</td>
-      <td>0.02</td>
-      <td>-0.32</td>
-      <td>0.35</td>
-      <td>0.67</td>
-      <td>-10.30–7.52</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>-0.00 (0.52)</td>
-      <td>0.02</td>
-      <td>-0.32</td>
-      <td>0.35</td>
-      <td>0.67</td>
-      <td>-10.30–7.52</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V26</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>0.05 (0.46)</td>
-      <td>0.01</td>
-      <td>-0.26</td>
-      <td>0.40</td>
-      <td>0.66</td>
-      <td>-1.15–2.75</td>
-      <td>72036301.0</td>
-      <td>4.573e-03</td>
-      <td>0.075</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>0.00 (0.48)</td>
-      <td>-0.05</td>
-      <td>-0.33</td>
-      <td>0.24</td>
-      <td>0.57</td>
-      <td>-2.60–3.52</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>0.00 (0.48)</td>
-      <td>-0.05</td>
-      <td>-0.33</td>
-      <td>0.24</td>
-      <td>0.57</td>
-      <td>-2.60–3.52</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V27</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>0.21 (1.25)</td>
-      <td>0.39</td>
-      <td>-0.02</td>
-      <td>0.82</td>
-      <td>0.84</td>
-      <td>-7.26–3.05</td>
-      <td>94018959.0</td>
-      <td>4.334e-52</td>
-      <td>0.403</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>0.00 (0.39)</td>
-      <td>0.00</td>
-      <td>-0.07</td>
-      <td>0.09</td>
-      <td>0.16</td>
-      <td>-22.57–31.61</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>0.00 (0.40)</td>
-      <td>0.00</td>
-      <td>-0.07</td>
-      <td>0.09</td>
-      <td>0.16</td>
-      <td>-22.57–31.61</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div><div class="output text_html"><div>
-<style scoped>
-    .dataframe tbody tr th:only-of-type {
-        vertical-align: middle;
-    }
-
-    .dataframe tbody tr th {
-        vertical-align: top;
-    }
-
-    .dataframe thead th {
-        text-align: right;
-    }
-</style>
-<table border="1" class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th>Variable</th>
-      <th>Grupo</th>
-      <th>n</th>
-      <th>Media (SD)</th>
-      <th>Mediana</th>
-      <th>Q1</th>
-      <th>Q3</th>
-      <th>IQR</th>
-      <th>Min–Max</th>
-      <th>U</th>
-      <th>p</th>
-      <th>RBC</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>0</th>
-      <td>V28</td>
-      <td>Fraude</td>
-      <td>473</td>
-      <td>0.08 (0.53)</td>
-      <td>0.15</td>
-      <td>-0.10</td>
-      <td>0.37</td>
-      <td>0.47</td>
-      <td>-1.87–1.78</td>
-      <td>86597204.0</td>
-      <td>3.174e-28</td>
-      <td>0.293</td>
-    </tr>
-    <tr>
-      <th>1</th>
-      <td></td>
-      <td>No fraude</td>
-      <td>283253</td>
-      <td>0.00 (0.33)</td>
-      <td>0.01</td>
-      <td>-0.05</td>
-      <td>0.08</td>
-      <td>0.13</td>
-      <td>-15.43–33.85</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <th>2</th>
-      <td></td>
-      <td>Total</td>
-      <td>283726</td>
-      <td>0.00 (0.33)</td>
-      <td>0.01</td>
-      <td>-0.05</td>
-      <td>0.08</td>
-      <td>0.13</td>
-      <td>-15.43–33.85</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div></div></div>
+<span class="ne">KeyboardInterrupt</span>: 
+</pre></div>
+</div>
+</div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -4278,7 +3231,7 @@ dtype: int64
 
 
 <span class="c1"># ahora, calculamos el indice de solapamiento</span>
-<span class="k">def</span><span class="w"> </span><span class="nf">indice_solapamiento</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+<span class="k">def</span> <span class="nf">indice_solapamiento</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
     
     <span class="c1"># calculamos los intervalos de fraude y no fraude</span>
     <span class="n">q1_fraude</span><span class="p">,</span> <span class="n">q3_fraude</span> <span class="o">=</span> <span class="n">x</span><span class="p">[</span><span class="s1">&#39;Q1_F&#39;</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="s1">&#39;Q3_F&#39;</span><span class="p">]</span>
@@ -4317,7 +3270,7 @@ dtype: int64
 
 
 <span class="c1"># clasificación según criterios preestablecidos</span>
-<span class="k">def</span><span class="w"> </span><span class="nf">clasificacion_criterio</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+<span class="k">def</span> <span class="nf">clasificacion_criterio</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
     <span class="n">valor_abs_d</span> <span class="o">=</span> <span class="nb">abs</span><span class="p">(</span><span class="n">x</span><span class="p">[</span><span class="s1">&#39;rbc&#39;</span><span class="p">])</span> <span class="c1"># calculamos valor absoluto coeficiente de Cohen</span>
     <span class="n">indice_S</span> <span class="o">=</span> <span class="n">x</span><span class="p">[</span><span class="s1">&#39;S&#39;</span><span class="p">]</span> <span class="c1"># calcula los indices de S</span>
     
@@ -5047,11 +4000,11 @@ dtype: int64
 <p>Además, se evaluó el uso del parámetrio <strong>class_weight = “balanced”</strong> en la regresión logística, pues este ajusta automáticamente el peso de cada clase durante el entrenamiento, asignando mayor penalización a los errores sobre la clase de fraude, para incentivar al modelo a prestar más atención a la detección de fraude. Siguiendo este orden de ideas, se usó <strong>SatratifiedKFold</strong>, ya que preserva la proporción de clases en cada partición del dataset. Esto es importante en datasets desbalanceados como este, ya que garantiza que cada fold contenga una representación adecuada de ambas clases. Finalmente, se usa la regresión logística como modelo base, por su simplicidad, interpretabilidad y uso en problemas de clasificación binaria.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.model_selection</span><span class="w"> </span><span class="kn">import</span> <span class="n">GridSearchCV</span><span class="p">,</span> <span class="n">train_test_split</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.linear_model</span><span class="w"> </span><span class="kn">import</span> <span class="n">LogisticRegression</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">classification_report</span><span class="p">,</span> <span class="n">roc_auc_score</span><span class="p">,</span> <span class="n">confusion_matrix</span><span class="p">,</span> <span class="n">f1_score</span><span class="p">,</span> <span class="n">recall_score</span><span class="p">,</span> <span class="n">precision_score</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.model_selection</span><span class="w"> </span><span class="kn">import</span> <span class="n">StratifiedKFold</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">pandas</span> <span class="k">as</span> <span class="nn">pd</span>
+<span class="kn">from</span> <span class="nn">sklearn.model_selection</span> <span class="kn">import</span> <span class="n">GridSearchCV</span><span class="p">,</span> <span class="n">train_test_split</span>
+<span class="kn">from</span> <span class="nn">sklearn.linear_model</span> <span class="kn">import</span> <span class="n">LogisticRegression</span>
+<span class="kn">from</span> <span class="nn">sklearn.metrics</span> <span class="kn">import</span> <span class="n">classification_report</span><span class="p">,</span> <span class="n">roc_auc_score</span><span class="p">,</span> <span class="n">confusion_matrix</span><span class="p">,</span> <span class="n">f1_score</span><span class="p">,</span> <span class="n">recall_score</span><span class="p">,</span> <span class="n">precision_score</span>
+<span class="kn">from</span> <span class="nn">sklearn.model_selection</span> <span class="kn">import</span> <span class="n">StratifiedKFold</span>
 
 <span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;C:\Users\Alejandra\Desktop\datavis_py\data\creditcard.csv&quot;</span><span class="p">)</span>
 
@@ -5175,9 +4128,9 @@ weighted avg       1.00      1.00      1.00     71202
 <p>Se obtuvo un <code class="docutils literal notranslate"><span class="pre">precision</span> <span class="pre">=</span> <span class="pre">0.87</span></code>, esto es, el modelo tiene razón el 87% de las veces que predice que una transacción es fraude, lo que implica que el modelo genera pocas falsas alarmas. No obstante, se obtuvo un <code class="docutils literal notranslate"><span class="pre">recall</span> <span class="pre">=</span> <span class="pre">0.61</span></code>, el modelo detecta aproximadamente un 61% de los fraudes reales, y el 39% de los fraudes no los detecta, esto es importante, porque estos casos representan pérdidas potenciales. Finalmente, se obtuvo un <code class="docutils literal notranslate"><span class="pre">F1</span> <span class="pre">=</span> <span class="pre">0.72</span></code>, es decir hay un relativo equilibrio entre precisión y recall, aunque todavía existe margen de mejora para detectar más fraudes.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">precision_recall_curve</span><span class="p">,</span> <span class="n">roc_curve</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">sklearn.metrics</span> <span class="kn">import</span> <span class="n">precision_recall_curve</span><span class="p">,</span> <span class="n">roc_curve</span>
+<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
 
 <span class="n">precision</span><span class="p">,</span> <span class="n">recall</span><span class="p">,</span> <span class="n">thresholds</span> <span class="o">=</span> <span class="n">precision_recall_curve</span><span class="p">(</span><span class="n">y_test</span><span class="p">,</span> <span class="n">y_prob</span><span class="p">)</span>
 <span class="n">fpr</span><span class="p">,</span> <span class="n">tpr</span><span class="p">,</span> <span class="n">thresholdsr</span> <span class="o">=</span> <span class="n">roc_curve</span><span class="p">(</span><span class="n">y_test</span><span class="p">,</span> <span class="n">y_prob</span><span class="p">)</span>
@@ -5239,7 +4192,7 @@ weighted avg       1.00      1.00      1.00     71202
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">threshold</span> <span class="o">=</span> <span class="mf">0.12</span>
 <span class="n">y_pred_new</span> <span class="o">=</span> <span class="p">(</span><span class="n">y_prob</span> <span class="o">&gt;=</span> <span class="n">threshold</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">confusion_matrix</span><span class="p">,</span> <span class="n">precision_score</span><span class="p">,</span> <span class="n">recall_score</span><span class="p">,</span> <span class="n">f1_score</span>
+<span class="kn">from</span> <span class="nn">sklearn.metrics</span> <span class="kn">import</span> <span class="n">confusion_matrix</span><span class="p">,</span> <span class="n">precision_score</span><span class="p">,</span> <span class="n">recall_score</span><span class="p">,</span> <span class="n">f1_score</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">confusion_matrix</span><span class="p">(</span><span class="n">y_test</span><span class="p">,</span> <span class="n">y_pred_new</span><span class="p">))</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Precision:&quot;</span><span class="p">,</span> <span class="n">precision_score</span><span class="p">(</span><span class="n">y_test</span><span class="p">,</span> <span class="n">y_pred_new</span><span class="p">))</span>
@@ -5294,10 +4247,11 @@ F1: 0.6913580246913581
 
               
               
-              
-              
-                <footer class="prev-next-footer d-print-none">
+                <footer class="bd-footer-article">
                   
+<div class="footer-article-items footer-article__inner">
+  
+    <div class="footer-article-item"><!-- Previous / next buttons -->
 <div class="prev-next-area">
     <a class="left-prev"
        href="intro.html"
@@ -5308,7 +4262,10 @@ F1: 0.6913580246913581
         <p class="prev-next-title">Bienvenido a nuestro Análisis Exploratorio de datos</p>
       </div>
     </a>
+</div></div>
+  
 </div>
+
                 </footer>
               
             </div>
@@ -5316,7 +4273,6 @@ F1: 0.6913580246913581
             
               
                 <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
-
 
   <div class="sidebar-secondary-item">
   <div class="page-toc tocsection onthispage">
@@ -5367,7 +4323,6 @@ By Alejandra Meneses y Mariangel Yepes
   
   <div class="footer-item">
     
-
   <p class="copyright">
     
       © Copyright 2022.
@@ -5394,8 +4349,8 @@ By Alejandra Meneses y Mariangel Yepes
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script src="_static/scripts/bootstrap.js?digest=e353d410970836974a52"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=e353d410970836974a52"></script>
 
   <footer class="bd-footer">
   </footer>
